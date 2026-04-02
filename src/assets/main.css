@@ -1,0 +1,105 @@
+@import url("https://fonts.font.im/css?family=Kanit");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap");
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+  --color-on-primary-container: #3e5841;
+  --color-on-error-container: #742410;
+  --color-on-secondary-container: #415366;
+  --color-background: #f8fafa;
+  --color-on-tertiary-container: #456251;
+  --color-tertiary-fixed: #dbfce5;
+  --color-error-container: #fe8b70;
+  --color-on-secondary: #f7f9ff;
+  --color-primary: #4a654d;
+  --color-on-primary-fixed: #2c452f;
+  --color-on-error: #fff7f6;
+  --color-surface-container-lowest: #ffffff;
+  --color-secondary: #4f6174;
+  --color-on-background: #2a3435;
+  --color-surface-container-highest: #d9e5e6;
+  --color-inverse-on-surface: #9b9d9e;
+  --color-secondary-fixed-dim: #c3d6ed;
+  --color-inverse-primary: #e0ffe0;
+  --color-on-secondary-fixed-variant: #4b5d70;
+  --color-surface-container-low: #f0f4f5;
+  --color-on-primary-fixed-variant: #48624a;
+  --color-primary-dim: #3f5942;
+  --color-surface-variant: #d9e5e6;
+  --color-on-tertiary-fixed: #33503f;
+  --color-surface-bright: #f8fafa;
+  --color-error: #9e422c;
+  --color-outline-variant: #a9b4b5;
+  --color-secondary-container: #d1e4fb;
+  --color-outline: #727d7e;
+  --color-surface: #f8fafa;
+  --color-on-secondary-fixed: #2f4153;
+  --color-surface-container-high: #e1eaeb;
+  --color-tertiary: #496554;
+  --color-primary-fixed-dim: #bedcbe;
+  --color-primary-fixed: #cceacc;
+  --color-secondary-fixed: #d1e4fb;
+  --color-on-primary: #e4ffe3;
+  --color-secondary-dim: #435568;
+  --color-surface-dim: #cfddde;
+  --color-on-surface: #2a3435;
+  --color-surface-tint: #4a654d;
+  --color-on-tertiary-fixed-variant: #506d5b;
+  --color-tertiary-container: #dbfce5;
+  --color-tertiary-dim: #3d5948;
+  --color-inverse-surface: #0b0f0f;
+  --color-error-dim: #5c1202;
+  --color-surface-container: #e9eff0;
+  --color-on-tertiary: #e7ffed;
+  --color-tertiary-fixed-dim: #cdedd7;
+  --color-on-surface-variant: #566162;
+  --color-primary-container: #cceacc;
+
+  --radius-default: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+}
+
+:root {
+  font-family: "Kanit", sans-serif;
+}
+
+html,
+body,
+#app,
+* {
+  font-family: "Kanit", sans-serif;
+}
+
+body {
+  background-color: #f8fafa;
+  color: #2a3435;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined" !important;
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 300,
+    "GRAD" 0,
+    "opsz" 24;
+}
+
+.glass-nav {
+  background: rgba(248, 250, 250, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
